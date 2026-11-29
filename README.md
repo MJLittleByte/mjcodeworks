@@ -9,7 +9,7 @@ each MJ Codeworks app. Plain HTML, CSS and JavaScript: no framework and no build
 site/                         ← everything in here is published
   index.html                  home page (hero, services, process, about, contact)
   privacy/index.html          website privacy policy + list of app policies
-  apps/<app>/privacy/         one privacy policy per app (sgbusxing (SG Bus Go), sgcarbuddy, speedtick, amblyofit); amblyofit also has terms/
+  apps/<app>/privacy/         one privacy policy per app (sgbusgo, sgcarbuddy, speedtick, amblyofit); amblyofit also has terms/
   404.html                    "page not found" (uses root-absolute links, so it only works on the custom domain)
   app-ads.txt                 AdMob authorised sellers file (see below)
   robots.txt, sitemap.xml, favicon.svg
@@ -102,7 +102,7 @@ mail host for the domain (for example Google Workspace or Zoho Mail). Moving to 
 ## Google Play checklist
 
 - Update each app's **Privacy policy URL** in Play Console to its new address, e.g.
-  `https://mjcodeworks.org/apps/sgbusxing/privacy/`. Keep the old URLs online until every listing has been updated.
+  `https://mjcodeworks.org/apps/sgbusgo/privacy/` (the old `apps/sgbusxing/privacy/` path redirects there). Keep the old URLs online until every listing has been updated.
 - Set the developer **Website** to `https://mjcodeworks.org` and the public contact **Email** to
   `support@mjcodeworks.org` (once forwarding has been tested).
 - **app-ads.txt:** AdMob reads `https://mjcodeworks.org/app-ads.txt` (the developer website's domain). Put the real
