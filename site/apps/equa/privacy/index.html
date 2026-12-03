@@ -140,13 +140,14 @@
                 a list of the ranked puzzles you already submitted</td>
               <td>To rank players fairly and stop the same puzzle from counting twice. When you submit a ranked puzzle,
                 the server checks your answer and time, then keeps only the totals, not your moves.</td>
-              <td>Until you leave leagues</td>
+              <td>Until you leave leagues. Weekly totals and the list of submitted puzzles are deleted 7 days after
+                that week ends; your league history 8 weeks after.</td>
             </tr>
             <tr>
               <td><strong>Weekly league tables</strong> (generated name, country, Brains, rank)</td>
               <td>Every player in a group sees the same standings, and last week’s result decides who moves up.</td>
-              <td>The current week: until you leave. Weeks that have ended stay as that week’s final results (see
-                section 8)</td>
+              <td>Until you leave leagues, and never longer than this: world and region leaderboards 1 day after the
+                week ends, league groups and their final results 8 weeks (56 days) after the week ends</td>
             </tr>
           </tbody>
         </table>
@@ -154,9 +155,10 @@
       <p><strong>Where:</strong> our league server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare
         Workers and Durable Objects</a> (Cloudflare, Inc.), which may store and process data in data centres around the
         world. Like every internet request, Cloudflare receives your IP address and basic technical details (such as the
-        user agent) to deliver the request. Your IP address is used for about one minute to limit abusive traffic and may
-        appear in Cloudflare’s short-lived operational logs, kept for up to 7 days to fix errors and stop abuse. We do not
-        combine these logs with league data or use them to identify you.</p>
+        user agent) to deliver the request. Your IP address is used for about one minute to limit abusive traffic and is not
+        stored. Our server does not keep request logs; it only logs errors, kept for up to 7 days to fix them. We do not
+        combine these logs with league data or use them to identify you. Deleted data can remain in Cloudflare’s
+        automatic recovery copies for up to 30 days before it is gone for good; we never restore it.</p>
       <p>No email, phone number, contacts, device location, photos, advertising ID or free text is ever sent to our server.
         There is no chat and no way to message other players.</p>
 
@@ -235,18 +237,18 @@
       <h2 id="delete">8. Delete your data</h2>
       <ul>
         <li><strong>League data, in the app:</strong> open <em>Leagues → ⓘ How leagues work → Leave leagues</em> and confirm.
-          The app deletes the player ID from your phone and asks our server to delete your player profile, your weekly
-          totals and your league history, and to remove you from this week’s league group and leaderboards. It happens
-          immediately. Your progress, coins and medals stay on your phone, and you can join again later as a new
+          The app deletes the player ID from your phone and our server erases everything linked to it: your player
+          profile, weekly totals, league history, and your name, country and score in every league group and leaderboard,
+          including weeks that have already ended. It happens immediately; if your phone is offline, the app retries until
+          the server confirms. Your progress, coins and medals stay on your phone, and you can join again later as a new
           player.</li>
         <li><strong>League data, by email:</strong> if you can’t use the app any more (for example you uninstalled it
           without leaving), email <a href="mailto:support@mjcodeworks.org">support@mjcodeworks.org</a> with the subject
           “Delete my Equa league data” and your league name (for example “Clever Otter 42”) and, if you can, your country
           and roughly when you last played. We will delete the matching profile within 30 days and confirm by email.</li>
-        <li><strong>What remains:</strong> the final tables of weeks that have <em>already ended</em> keep the generated
-          name, country flag and score as that week’s result, so other players’ past rankings don’t change. After your
-          profile is deleted nothing links those entries to you or your phone. Ask us by email if you want them removed as
-          well.</li>
+        <li><strong>What remains:</strong> nothing that identifies you. In weeks that have already ended, your place in
+          the final table becomes an empty, anonymous slot (no ID, name, country or score), so other players’ past ranks
+          and rewards don’t change.</li>
         <li><strong>Everything on your phone:</strong> uninstall the app or clear its storage. Android backups are managed
           in your Google account settings; Transfer files are wherever you saved them.</li>
         <li><strong>Ads data</strong> (only once ads are introduced): held by Google; see <a href="https://myadcenter.google.com/">My Ad Center</a> and
