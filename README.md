@@ -9,7 +9,7 @@ each MJ Codeworks app. Plain HTML, CSS and JavaScript: no framework and no build
 site/                         ← everything in here is published
   index.html                  home page (hero, services, process, about, contact)
   privacy/index.html          website privacy policy + list of app policies
-  apps/<app>/privacy/         one privacy policy per app (sgbusgo, sgcarbuddy, dosewise, sipwise, speedtick, amblyofit); amblyofit also has terms/
+  apps/<app>/privacy/         one privacy policy per app (sgbusgo, sgcarbuddy, equa, blockfill, dosewise, sipwise, speedtick, amblyofit); amblyofit also has terms/
   404.html                    "page not found" (uses root-absolute links, so it only works on the custom domain)
   app-ads.txt                 AdMob authorised sellers file (see below)
   robots.txt, sitemap.xml, favicon.svg
