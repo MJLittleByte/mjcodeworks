@@ -61,7 +61,7 @@
     <header class="legal-hero">
       <p class="kicker">SG Car Buddy · Android app</p>
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Effective 3 December 2026 · applies to the SG Car Buddy app for Android (<code>com.sgcarbuddy.app</code>)</p>
+      <p class="legal-meta">Effective 7 December 2026 · applies to the SG Car Buddy app for Android (<code>com.sgcarbuddy.app</code>)</p>
     </header>
 
     <article class="prose">
@@ -72,9 +72,10 @@
           <li>Your location is used <strong>on your phone only</strong> and is never sent to our server. The app downloads
             island-wide data and matches it to your location on the phone.</li>
           <li>Your parked car, saved places, reminders and settings stay on your phone.</li>
-          <li>The current version has no ads, no analytics, no tracking and no crash-reporting SDKs. We do not sell personal data.</li>
-          <li>To keep the app free, a future version may show ads from Google AdMob. What that changes is explained in
-            <a href="#ads">section 6</a>, and this policy will be updated before that version is released.</li>
+          <li>No analytics, no tracking and no crash-reporting SDKs. We do not sell personal data.</li>
+          <li>To keep the app free, a small <strong>Google AdMob banner</strong> appears at the bottom of the main screens
+            (from version 0.1.2). Never on detail pages or in the camera viewer. AdMob collects some data, explained in
+            <a href="#ads">section 6</a>.</li>
         </ul>
       </div>
 
@@ -116,8 +117,8 @@
       <h2>4. Information sent over the internet</h2>
       <p>To show live information, the app connects to the services below. Like every internet request, each one
         receives your device’s <strong>IP address</strong> and basic technical details (such as the app’s user agent) as
-        part of the connection. None of these requests contains your name, account, contacts, advertising ID or location
-        coordinates.</p>
+        part of the connection. None of these requests contains your name, account, contacts or location coordinates; only
+        the Google AdMob requests include the advertising ID (section 6).</p>
       <div class="table-scroll">
         <table>
           <thead><tr><th>Service</th><th>What the app sends</th><th>Why</th></tr></thead>
@@ -147,6 +148,11 @@
               <td>Requests for map tiles of the area shown on screen.</td>
               <td>Drawing the map.</td>
             </tr>
+          <tr>
+            <td><a href="https://admob.google.com/">Google AdMob</a> (Google Mobile Ads SDK)</td>
+            <td>Advertising ID, IP address, device and app information, ad interactions and diagnostics (section 6).</td>
+            <td>Showing the banner ad, measuring it and preventing ad fraud.</td>
+          </tr>
           </tbody>
         </table>
       </div>
@@ -170,25 +176,27 @@
         example “Free parking ends at 10:30 pm”). No push server is involved and nothing about your parking is sent to us.
         You can turn notifications off in Android Settings at any time.</p>
 
-      <h2 id="ads">6. Advertising (planned)</h2>
-      <p><strong>The current version of SG Car Buddy shows no ads</strong> and contains no advertising code. To keep the
-        app free, we may add ads in a future version:</p>
+      <h2 id="ads">6. Advertising</h2>
+      <p>To keep the app free, SG Car Buddy shows ads from <strong>Google AdMob</strong>, starting with version 0.1.2:</p>
       <ul>
-        <li><strong>A banner</strong> at the bottom of the main screens and at most one ad in the camera feed. No full-screen
-          ads, and never inside the full-screen camera viewer.</li>
-        <li>Ads would be provided by <strong>Google AdMob</strong>. When ads are shown, the AdMob SDK collects and shares with
-          Google: your device’s <strong>advertising ID</strong>, IP address (from which an approximate location can be
-          derived), device and app information, and how you interact with ads. Google uses this to serve ads, measure
-          them and prevent fraud, as described in
+        <li><strong>One banner</strong> at the bottom of the four main screens (Parking, EV, Roads, Weather), under the tab
+          bar. No full-screen ads. The banner is hidden on carpark and charger details, search, settings, your parked car,
+          the full-screen camera viewer and while a pop-up sheet is open.</li>
+        <li>The Google Mobile Ads SDK in the app collects and shares with Google: your device’s <strong>advertising
+          ID</strong>, IP address (from which an approximate location can be derived), device and app information, ad
+          interactions, and diagnostic data. Google uses this to serve and measure ads and to prevent fraud, as described in
           <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps
-          that use its services</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</li>
-        <li>Where the law requires it (for example in the EU, UK and Switzerland), the app will ask for your consent before
-          showing personalised ads. Without consent you will see non-personalised ads.</li>
-        <li>Your parked car, saved places, settings and location coordinates will still stay on your phone and will not be
-          given to advertisers by us.</li>
+          that use its services</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. See also
+          Google’s <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">data disclosure for the
+          Google Mobile Ads SDK</a>.</li>
+        <li>Where the law requires it (for example in the EU, UK and Switzerland), the app asks for your consent before ads
+          are shown, using Google’s consent form. You can change your choice later in <em>Settings → Ad privacy
+          choices</em>. Without consent for personalised ads, you see non-personalised ads.</li>
+        <li>You can reset or delete your advertising ID, or opt out of personalised ads, in <em>Android Settings → Privacy
+          → Ads</em> (or <em>Settings → Google → Ads</em>).</li>
+        <li>Your parked car, saved places, settings and location coordinates stay on your phone and are never given to
+          advertisers by us. The app does not pass your GPS location to the ads SDK.</li>
       </ul>
-      <p>Before releasing a version with ads, we will update this policy and its effective date, the app’s Google Play
-        Data safety section and its “Contains ads” label.</p>
 
       <h2>7. Security</h2>
       <p>All connections from the app use HTTPS (encrypted in transit). Our data-provider keys are kept on the server and
