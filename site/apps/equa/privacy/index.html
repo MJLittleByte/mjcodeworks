@@ -61,7 +61,7 @@
     <header class="legal-hero">
       <p class="kicker">Equa · Android game</p>
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Effective 3 December 2026 · applies to Equa, the math crossword puzzle game for Android (<code>com.app.equa</code>)</p>
+      <p class="legal-meta">Effective 14 December 2026 · applies to Equa, the math crossword puzzle game for Android (<code>com.app.equa</code>)</p>
     </header>
 
     <article class="prose">
@@ -73,10 +73,9 @@
           <li><strong>Leagues are optional.</strong> If you join, our server keeps a random player ID, a generated name (such
             as “Clever Otter 42”), your country and your league scores. <a href="#delete">Leave leagues</a> in the app to
             delete them.</li>
-          <li><strong>The current version shows no ads</strong> and has no in-app purchases. If ads from Google AdMob are
-            introduced in a later update, we will tell you in advance and update this policy first (<a href="#ads">section
-            4</a>).</li>
-          <li>No analytics or tracking SDKs, no chat, no location permission. We do not sell personal data.</li>
+          <li><strong>Equa shows ads from Google AdMob</strong> under our Fair Play rules, and has no in-app purchases.
+            Players under 13 get child-directed ads only (<a href="#ads">section 4</a>).</li>
+          <li>Apart from Google AdMob, no analytics or tracking SDKs. No chat, no location permission. We do not sell personal data.</li>
         </ul>
       </div>
 
@@ -92,8 +91,8 @@
         <li><strong>Progress:</strong> Journey levels and stars, Daily Challenge days, streaks, coins, hints, Brains, badges,
           medals, trophies, tile skins, statistics, unfinished puzzles and your results history.</li>
         <li><strong>Settings</strong> such as sound, vibration, large text, number signs and the daily reminder time.</li>
-        <li><strong>Ad pacing counters</strong> (how many puzzles since the last ad), so ads follow our Fair Play limits:
-          only once ads are introduced. The current version stores none.</li>
+        <li><strong>Ad pacing counters</strong> (how many puzzles since the last ad, and the day the app was first opened
+          with ads), so ads follow our Fair Play limits. They stay on your phone.</li>
         <li>If you joined leagues: your <strong>league player ID and sign-in token</strong>, and the latest league
           standings so the Home screen works offline.</li>
       </ul>
@@ -163,17 +162,12 @@
         There is no chat and no way to message other players.</p>
 
       <h2 id="ads">4. Advertising (Google AdMob)</h2>
-      <div class="summary-card">
-        <strong>The current version of Equa shows no ads.</strong>
-        <p>The Google Mobile Ads SDK is built into the app but switched off: it is never started, makes no ad requests,
-          shows no consent message, and the app does not request the advertising ID permission. Everything below in this
-          section applies <strong>only once ads are introduced</strong> in a later update. Before that update is released we
-          will update this page and its effective date and announce the change in the app’s release notes on Google
-          Play.</p>
-      </div>
-      <p>Once ads are introduced, Equa stays free by showing ads under our <strong>Fair Play</strong> rules: never during a puzzle and never
-        when the app opens, no ads for your first puzzles, full-screen ads only after a finished puzzle and at most every
-        few puzzles, and reward videos only when you choose to watch one. There are no in-app purchases.</p>
+      <p>Equa stays free by showing ads under our <strong>Fair Play</strong> rules: never during a puzzle and never when
+        the app opens; no ads for your first 10 puzzles and first 2 days; after that, <strong>one full-screen ad (which can
+        be a short video) after every 3 finished puzzles</strong>, and never after the Daily Challenge, a Journey gate, a
+        new badge or a streak milestone. A small <strong>banner ad</strong> can also appear at the bottom of the Home,
+        Journey, Leagues and Awards screens after the ad-free start, never during a puzzle. Reward videos play only when you
+        choose to watch one. There are no in-app purchases.</p>
       <p>Ads are provided by <strong>Google AdMob</strong>. To show ads, measure them and prevent fraud, the Google Mobile
         Ads SDK in the app collects and shares with Google, as Google describes in its
         <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">data disclosure for the
@@ -208,8 +202,9 @@
         <li><strong>Internet and network state:</strong> leagues (optional). Everything else works offline.</li>
         <li><strong>Notifications</strong> (and starting after a restart): the optional daily reminder.</li>
         <li><strong>Vibration:</strong> haptic feedback, which you can switch off.</li>
-        <li><strong>Advertising ID</strong> (<code>AD_ID</code>): <strong>not requested</strong> by the current version. Once
-          ads are introduced, AdMob uses it only for players aged 13 and over.</li>
+        <li><strong>Advertising ID</strong> (<code>AD_ID</code>): requested for AdMob. It is used only for players aged 13
+          and over; for players under 13 or of unknown age, ad requests are tagged child-directed and the advertising ID is
+          not sent.</li>
       </ul>
       <p>Equa does not request location, camera, microphone, contacts or storage permissions.</p>
 
@@ -218,17 +213,17 @@
         first-run age question is neutral: it doesn’t suggest an answer and it can’t be retaken. If the player is under 13,
         or before the question is answered, the app runs in <strong>Junior mode</strong>:</p>
       <ul>
-        <li><strong>No ads in the current version.</strong> Once ads are introduced, they are <strong>child-directed</strong>
-          in Junior mode: every ad request is tagged for child-directed treatment and for users
-          under the age of consent, with a maximum ad content rating of <strong>G</strong>. That means no personalised or
-          interest-based ads and no remarketing, and the advertising ID is not sent. The consent message isn’t shown, and
-          full-screen ads are spaced out further than for older players.</li>
+        <li><strong>Ads are child-directed in Junior mode:</strong> every ad request (banner, full-screen and reward
+          videos) is tagged for child-directed treatment and for users under the age of consent, with a maximum ad content
+          rating of <strong>G</strong>. That means no personalised or interest-based ads and no remarketing, and the
+          advertising ID is not sent. The consent message isn’t shown. Full-screen ads follow the same rhythm as for older
+          players: one after every 3 finished puzzles.</li>
         <li><strong>Leagues are off.</strong> They can only be turned on after a grown-up passes a <strong>parental
           check</strong>. Even then, the child plays under a generated name and only the data in section 3 is sent.</li>
         <li><strong>We do not collect personal information from children:</strong> no name, email, photo, voice, contacts,
           location or free text, and children can’t chat with or message anyone.</li>
-        <li>Once ads are introduced, we will only use advertising SDKs certified under Google Play’s Families Self-Certified
-          Ads SDK Program (Google AdMob).</li>
+        <li>We only use advertising SDKs certified under Google Play’s Families Self-Certified Ads SDK Program (Google
+          AdMob).</li>
       </ul>
       <p>Parents and guardians can ask us what league data exists for their child and have it deleted, or have league
         participation stopped, by emailing <a href="mailto:support@mjcodeworks.org">support@mjcodeworks.org</a>
@@ -251,14 +246,13 @@
           and rewards don’t change.</li>
         <li><strong>Everything on your phone:</strong> uninstall the app or clear its storage. Android backups are managed
           in your Google account settings; Transfer files are wherever you saved them.</li>
-        <li><strong>Ads data</strong> (only once ads are introduced): held by Google; see <a href="https://myadcenter.google.com/">My Ad Center</a> and
+        <li><strong>Ads data:</strong> held by Google; see <a href="https://myadcenter.google.com/">My Ad Center</a> and
           Google’s Privacy Policy. You can reset or delete your advertising ID in Android Settings.</li>
       </ul>
 
       <h2>9. Sharing and selling</h2>
       <p>We do not sell or rent personal data, and we do not share league data with advertisers or anyone else. Data is
-        processed for us only by Cloudflare (hosting the league server). Once ads are introduced, ad data is also collected
-        directly by Google AdMob as described in section 4. We may disclose information if the law requires it.</p>
+        processed for us only by Cloudflare (hosting the league server). Ad data is also collected directly by Google AdMob as described in section 4. We may disclose information if the law requires it.</p>
 
       <h2>10. Security</h2>
       <p>All connections from the app use HTTPS (encrypted in transit). League sign-in tokens and ranked puzzle tickets are
@@ -270,13 +264,13 @@
         delete it, or to stop using it. Email <a href="mailto:support@mjcodeworks.org">support@mjcodeworks.org</a>; we
         reply within 30 days. Because we hold no account and only a random league ID, tell us your league name so we can
         find it. Where the GDPR applies, our legal bases are your request to join leagues (contract), our legitimate
-        interest in fair rankings and preventing abuse, and, once ads are introduced, your consent for personalised ads. You may also complain to
+        interest in fair rankings and preventing abuse, and your consent for personalised ads. You may also complain to
         your local data protection authority.</p>
 
       <h2>12. Changes to this policy</h2>
       <p>If this policy changes, we will update this page and the effective date above. Significant changes will also be
-        noted in the app’s release notes on Google Play. In particular, we will update this policy and announce it before
-        any version of Equa that shows ads is released.</p>
+        noted in the app’s release notes on Google Play. The version of 14 December 2026 introduced ads (Google AdMob), as
+        described in section 4.</p>
 
       <h2>13. Contact</h2>
       <p>MJ Codeworks (Google Play developer name: AURA Codeworks) · 25A Palandiamman Koil Street, Pallikaranai, Chennai 600100, Tamil Nadu, India ·
