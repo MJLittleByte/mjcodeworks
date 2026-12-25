@@ -82,14 +82,14 @@ Incoming mail is forwarded free of charge by Cloudflare Email Routing; there is 
 
 | Address                    | Used for                                    | Forwards to            |
 |----------------------------|---------------------------------------------|------------------------|
-| `hello@mjcodeworks.org`    | Website, new projects, general questions    | `krishve1589@gmail.com` |
-| `support@mjcodeworks.org`  | App users, app privacy policies, Play Store | `krishve1589@gmail.com` |
+| `hello@mjcodeworks.org`    | Website, new projects, general questions    | owner's private inbox |
+| `support@mjcodeworks.org`  | App users, app privacy policies, Play Store | owner's private inbox |
 
 Setup (Cloudflare dashboard → **Compute → Email Service → Email Routing**, or the domain's **Email** menu):
 
 1. **Onboard Domain** → `mjcodeworks.org`. Cloudflare adds the `MX`, SPF `TXT` and DKIM `TXT` records itself.
-2. **Destination Addresses** → add `krishve1589@gmail.com` and click the link in Cloudflare's verification email.
-3. **Routing Rules** → create `hello` → *Send to an email* → `krishve1589@gmail.com`, and the same for `support`.
+2. **Destination Addresses** → add the owner's private inbox (not recorded in this repo) and click the link in Cloudflare's verification email.
+3. **Routing Rules** → create `hello` → *Send to an email* → that inbox, and the same for `support`.
 4. Test from a *different* account (Gmail can hide mail that appears to come from itself), and check Spam.
 5. Optional Gmail filters: `to:(hello@mjcodeworks.org)` → label *MJ/Hello*, `to:(support@mjcodeworks.org)` → label
    *MJ/Support*.
