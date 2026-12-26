@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · Labyra Mind: Maze Puzzles · MJ Codeworks</title>
-  <meta name="description" content="Privacy policy for Labyra Mind: Maze Puzzles, the offline maze puzzle game for Android (com.app.labyramind) by MJ Codeworks.">
+  <meta name="description" content="Privacy policy for Labyra Mind: Maze Puzzles, the maze puzzle game for Android (com.app.labyramind) by MJ Codeworks.">
   <link rel="canonical" href="https://mjcodeworks.org/apps/labyra/privacy/">
   <meta name="theme-color" content="#f7f7fa">
   <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
@@ -61,7 +61,7 @@
     <header class="legal-hero">
       <p class="kicker">Labyra Mind: Maze Puzzles · Android game</p>
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Effective 25 December 2026 · applies to Labyra Mind: Maze Puzzles (“Labyra Mind” on your phone), the offline maze puzzle
+      <p class="legal-meta">Effective 26 December 2026 · applies to Labyra Mind: Maze Puzzles (“Labyra Mind” on your phone), the offline maze puzzle
         game for Android (<code>com.app.labyramind</code>)</p>
     </header>
 
@@ -69,11 +69,13 @@
       <div class="summary-card">
         <strong>In short</strong>
         <ul>
-          <li>Labyra Mind collects <strong>no personal information</strong>. No account, no sign-in, no email.</li>
-          <li>Your levels, stars, daily maze results, streak and settings stay <strong>on your phone</strong>. We run no
-            server for this game and receive none of it.</li>
-          <li>The game has <strong>no internet permission</strong>: it works fully offline and sends nothing anywhere.</li>
-          <li>No ads, no in-app purchases, no analytics, no crash reporting, no tracking SDKs, no advertising ID.</li>
+          <li>Labyra Mind has <strong>no account, no sign-in and no email</strong>. Your progress, coins, badges, league
+            results and settings stay <strong>on your phone</strong>; we run no server and receive none of it.</li>
+          <li>From version 1.1 the game shows <strong>ads from Google AdMob</strong> between mazes (never during one). To do
+            this, Google’s ads SDK collects your IP address, ad interactions, diagnostics and the advertising ID.</li>
+          <li>Where the law requires it, you are asked for consent first, and you can change it in <em>Settings → Ad
+            privacy choices</em>.</li>
+          <li>No in-app purchases, no analytics, no crash reporting. Leagues and rivals are simulated on your phone.</li>
           <li><a href="#delete">Delete your data</a> by clearing the game’s storage in Android Settings or by uninstalling.</li>
         </ul>
       </div>
@@ -89,7 +91,10 @@
       <ul>
         <li><strong>Progress:</strong> levels completed, stars, best number of moves and times, and hints remaining.</li>
         <li><strong>Daily maze:</strong> your daily results (moves, time, peeks and hints used) and your streak.</li>
-        <li><strong>Settings:</strong> colour theme, auto-run, vibration and reduce motion.</li>
+        <li><strong>Rewards:</strong> coins, hints, streak freezes, ball colours, badges and your weekly league results.
+          League rivals and the region and world boards are computer players generated on your phone.</li>
+        <li><strong>Settings:</strong> colour theme, music and sound, auto-run, vibration and reduce motion. Your region for
+          the league board comes from your phone’s language setting (for example English (India)), not from location.</li>
         <li><strong>Game counters:</strong> how many mazes you have finished, kept so a future version can space out
           features fairly. It never leaves your phone.</li>
       </ul>
@@ -108,7 +113,7 @@
         and we never see what you share.</p>
 
       <h2>3. Permissions</h2>
-      <p>The game asks for no permissions while you play. The only permission in the app is:</p>
+      <p>The game asks for no permissions while you play. The permissions in the app are:</p>
       <div class="table-scroll">
         <table>
           <thead><tr><th>Permission</th><th>Why</th></tr></thead>
@@ -118,29 +123,62 @@
               <td>Light haptic feedback when you bump a wall, collect a key or finish a maze. You can turn it off in
                 Settings.</td>
             </tr>
+            <tr>
+              <td><strong>Internet, network state</strong></td>
+              <td>Used only by Google’s ads SDK to load ads (version 1.1 and later). Mazes, music and leagues work
+                offline.</td>
+            </tr>
+            <tr>
+              <td><strong>Advertising ID</strong> (and Android’s ad services: ad ID, attribution, topics)</td>
+              <td>Used by Google’s ads SDK to show and measure ads and prevent fraud. You can reset or delete it in Android
+                Settings.</td>
+            </tr>
           </tbody>
         </table>
       </div>
-      <p>The game has <strong>no internet permission</strong>, and does not request location, camera, microphone,
-        contacts, photos, storage or notification permissions.</p>
+      <p>The game does not request location, camera, microphone, contacts, photos, storage or notification
+        permissions.</p>
 
       <h2>4. Data sent over the internet</h2>
-      <p>None. Every maze is generated on your phone, and all graphics and fonts are bundled in the game. It cannot
-        connect to the internet. The links to this policy, the terms of use and support in the game’s Settings open in
-        your phone’s browser or email app, outside the game.</p>
+      <p>The game itself sends nothing: every maze is generated on your phone, the music is synthesised on your phone, and
+        leagues are simulated on your phone. The only network traffic comes from Google’s ads SDK (see
+        <a href="#ads">Advertising</a>). Version 1.0 had no internet access at all. The links to this policy, the terms
+        of use and support in Settings open in your phone’s browser or email app, outside the game.</p>
 
       <h2>5. What our server keeps</h2>
       <p>Nothing. Labyra Mind has no backend server, no accounts, no analytics and no crash reporting.</p>
 
-      <h2 id="ads">6. Advertising and purchases</h2>
-      <p>This version shows <strong>no ads</strong> and has <strong>no in-app purchases</strong>. It contains no
-        advertising SDK and does not use the advertising ID. A later version may add ads (with an option to remove them).
-        Before that version is released, we will update this policy (including what the ad provider collects and how
-        consent works), the <a href="../terms/">terms of use</a> and the Google Play listing.</p>
+      <h2 id="ads">6. Advertising (Google AdMob) and purchases</h2>
+      <p>From version 1.1, Labyra Mind stays free by showing ads under fair rules: never during a maze and never when the
+        app opens; no ads for your first 10 mazes; after that, <strong>one full-screen ad (which can be a short video)
+        after every 5 finished mazes</strong>, at least 2 minutes apart, when you leave the result screen. Ads start
+        muted and the game’s music pauses while an ad shows. There are <strong>no in-app purchases</strong>; coins are
+        earned only by playing.</p>
+      <p>Ads are provided by <strong>Google AdMob</strong>. To show ads, measure them and prevent fraud, the Google Mobile
+        Ads SDK in the app collects and shares with Google, as Google describes in its
+        <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">data disclosure for the
+        Google Mobile Ads SDK</a>:</p>
+      <ul>
+        <li>your device’s <strong>IP address</strong> (from which a general location can be estimated);</li>
+        <li><strong>how you interact with ads and the app</strong> (for example app launches, taps and ad video views);</li>
+        <li><strong>diagnostic information</strong> about the SDK’s performance (for example crash logs and launch times);</li>
+        <li><strong>device identifiers</strong>: the advertising ID and app set ID.</li>
+      </ul>
+      <p>Google uses this data under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> and
+        <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps
+        that use its services</a>. We do not give Google your progress, coins, league results or anything else from the
+        game.</p>
+      <h3>Your choices about ads</h3>
+      <ul>
+        <li>Where the law requires consent (for example in the EU, the UK and Switzerland), the app shows Google’s consent
+          message (Google User Messaging Platform) before personalised ads. Without consent you get non-personalised ads.
+          You can change your choice at any time in <em>Settings → Ad privacy choices</em>.</li>
+        <li>You can reset or delete your advertising ID in <em>Android Settings → Privacy → Ads</em>.</li>
+      </ul>
 
       <h2 id="children">7. Children</h2>
-      <p>The game is not directed at children under 13, but it collects no personal information from anyone, of any age.
-        There is no chat and no way to contact other people.</p>
+      <p>The game is not directed at children under 13, and we do not knowingly collect personal information from
+        children. There is no chat and no way to contact other people; league rivals are computer players.</p>
 
       <h2 id="delete">8. Delete your data</h2>
       <p>Labyra Mind has no accounts, and everything it stores is on your phone, so you can delete all of it yourself, at
@@ -151,12 +189,17 @@
         <li><strong>Android backup:</strong> if Android backup is on, a copy may be kept in your Google account backup.
           Delete it in <em>Google Drive → Backups</em> (or <em>Settings → Google → Backup</em>).</li>
       </ol>
+      <p><strong>Ad data:</strong> data collected by Google’s ads SDK is handled by Google; reset or delete your
+        advertising ID in <em>Android Settings → Privacy → Ads</em>, and see
+        <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> for Google’s deletion options.</p>
       <p><strong>What we keep:</strong> nothing. You can also email
         <a href="mailto:support@mjcodeworks.org?subject=Labyra%20Mind%20data%20deletion">support@mjcodeworks.org</a>
         with the subject “Labyra Mind data deletion”. We will reply within 30 days and confirm that we hold nothing.</p>
 
       <h2>9. Sharing and selling</h2>
-      <p>We do not sell, rent or share personal data. We have none: everything stays on your phone.</p>
+      <p>We do not sell, rent or share personal data, and we hold none: everything from the game stays on your phone.
+        The only data shared is what Google’s ads SDK collects and shares with Google, described in
+        <a href="#ads">section 6</a>.</p>
 
       <h2>10. Security</h2>
       <p>Game data is kept in the app’s private storage, which other apps can’t read. Android backups are encrypted and
@@ -164,18 +207,21 @@
 
       <h2>11. Your choices and rights</h2>
       <ul>
-        <li>Change the theme and turn auto-run, vibration and reduce motion on or off in Settings.</li>
+        <li>Change the theme and turn music, sounds, auto-run, vibration and reduce motion on or off in Settings.</li>
+        <li>Change your ad consent in <em>Settings → Ad privacy choices</em> (where required) and reset your advertising
+          ID in Android Settings.</li>
         <li>Depending on where you live (for example under Singapore’s Personal Data Protection Act 2012 (PDPA), India’s
           Digital Personal Data Protection Act 2023, the EU and UK GDPR or US state privacy laws), you can ask us what
           personal data we hold about you and ask us to correct or delete it. Email
           <a href="mailto:support@mjcodeworks.org">support@mjcodeworks.org</a>; we reply within 30 days. Because we hold
-          no data, in practice the answer is that we hold nothing. You may also complain to your local data protection
+          no data from the game, in practice the answer is that we hold nothing. You may also complain to your local data protection
           authority.</li>
       </ul>
 
       <h2>12. Third-party content</h2>
-      <p>The game is built with open-source software (Capacitor, React and others under MIT and similar licences) and uses
-        your phone’s system fonts. None of them collect data.</p>
+      <p>The game is built with open-source software (Capacitor, React and others under MIT and similar licences), uses
+        your phone’s system fonts, and makes its music live on your phone (no recordings). None of them collect data.
+        Ads are provided by Google AdMob (section 6).</p>
 
       <h2>13. Changes to this policy</h2>
       <p>If this policy changes, we will update this page and the effective date above. Significant changes (for example
