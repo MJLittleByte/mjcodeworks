@@ -61,7 +61,7 @@
     <header class="legal-hero">
       <p class="kicker">DoseWise · Android app</p>
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Effective 12 December 2026 · applies to the DoseWise medication reminder for Android (<code>com.app.dosewise</code>)</p>
+      <p class="legal-meta">Effective 26 December 2026 · applies to the DoseWise medication reminder for Android (<code>com.app.dosewise</code>)</p>
     </header>
 
     <article class="prose">
@@ -71,10 +71,10 @@
           <li>No account, no sign-in, no name, email or phone number asked.</li>
           <li>Your medicines, doses, visits, tests, diary and profiles are stored <strong>on your phone only</strong>. We have
             no server for them and cannot see them.</li>
-          <li>The current version does not send any information over the internet. Reminders are scheduled on your phone.</li>
-          <li>No ads, no analytics, no tracking and no crash-reporting SDKs in the current version. We do not sell personal data.</li>
-          <li>Your health information will <strong>never</strong> be given to advertisers. A future version may show a banner
-            ad; what that changes is explained in <a href="#ads">section 7</a>.</li>
+          <li>Reminders are scheduled on your phone. The app’s only internet use is one banner ad from Google AdMob on the
+            main tabs, which collects device and advertising information as explained in <a href="#ads">section 7</a>.</li>
+          <li>Your health information is <strong>never</strong> given to advertisers or to Google’s ad SDK.</li>
+          <li>No analytics and no crash-reporting SDKs. We do not sell personal data.</li>
         </ul>
       </div>
 
@@ -110,9 +110,10 @@
         data on the phone.</p>
 
       <h2>3. Information sent over the internet</h2>
-      <p><strong>The current version of DoseWise makes no network requests.</strong> The list of medicines registered in
-        Singapore is built into the app, so searching for a medicine happens on your phone. There is no server, account,
-        sync or cloud backup run by us.</p>
+      <p>DoseWise sends <strong>none of your health information</strong> over the internet. The list of medicines
+        registered in Singapore is built into the app, so searching for a medicine happens on your phone. There is no
+        server, account, sync or cloud backup run by us. The only network use is the banner ad provided by Google AdMob
+        (<a href="#ads">section 7</a>).</p>
       <p>Some actions hand information to another app that you choose:</p>
       <ul>
         <li><strong>Directions</strong> on a visit or test opens Google Maps with the place you typed.</li>
@@ -137,7 +138,8 @@
           settings; without it reminders may come a few minutes late.</li>
         <li><strong>Run at startup</strong> and <strong>vibrate</strong>: to set reminders again after the phone restarts,
           and to vibrate with them.</li>
-        <li><strong>Internet</strong>: declared for the planned ad banner (section 7). The current version does not use it.</li>
+        <li><strong>Internet</strong> and <strong>advertising ID</strong>: used only by Google’s ad SDK to show the banner
+          ad (section 7). The ad SDK also declares network-state and background-work permissions for its own use.</li>
       </ul>
       <p>DoseWise does <strong>not</strong> ask for your location, contacts, camera, microphone, photos, files, phone
         or SMS.</p>
@@ -149,13 +151,12 @@
         Health Organization’s Model List of Essential In Vitro Diagnostics. Preparation hints for tests are general; follow
         your clinic’s instructions.</p>
 
-      <h2 id="ads">7. Advertising (planned)</h2>
-      <p><strong>The current version of DoseWise shows no ads</strong> and contains no advertising code. To keep the app
-        free, we may add ads in a future version:</p>
+      <h2 id="ads">7. Advertising</h2>
+      <p>To keep DoseWise free, it shows ads from Google AdMob:</p>
       <ul>
         <li><strong>One banner</strong> below the bottom navigation of the main tabs. Never on the first-run screens, the
           dose sheet, forms, the medication report, notifications or full-screen.</li>
-        <li>Ads would be provided by <strong>Google AdMob</strong>. When ads are shown, the AdMob SDK collects and shares with
+        <li>Ads are provided by <strong>Google AdMob</strong>. When ads are shown, the AdMob SDK collects and shares with
           Google: your device’s <strong>advertising ID</strong>, IP address (from which an approximate location can be
           derived), device and app information, and how you interact with ads. Google uses this to serve ads, measure
           them and prevent fraud, as described in
@@ -163,12 +164,12 @@
           that use its services</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</li>
         <li><strong>Your health information is never shared:</strong> no medicine names, conditions, doses, visits, tests,
           diary entries or keywords from them are given to the ad SDK. Medicine, pharmacy and supplement ads and other
-          sensitive categories will be blocked.</li>
-        <li>Where the law requires it (for example in the EU, UK and Switzerland), the app will ask for your consent before
-          showing personalised ads. Without consent you will see non-personalised ads.</li>
+          sensitive categories are blocked.</li>
+        <li>Where the law requires it (for example in the EU, UK and Switzerland), the app asks for your consent before
+          any ad is requested, using Google’s consent form. You can change your choice at any time in
+          <em>Manage → Settings → Ad privacy choices</em>. Without consent you will see non-personalised ads or none.</li>
+        <li>You can reset or delete your advertising ID in <em>Android Settings → Privacy → Ads</em>.</li>
       </ul>
-      <p>Before releasing a version with ads, we will update this policy and its effective date, the app’s Google Play
-        Data safety section and its “Contains ads” label.</p>
 
       <h2>8. Security</h2>
       <p>Your data stays in the app’s private storage, which other apps cannot read and which Android encrypts on the
@@ -180,7 +181,8 @@
         <li>Edit or delete any medicine, visit, test, diary entry or dependent in the app at any time; removing a dependent
           deletes their medicines, history, visits, tests and diary.</li>
         <li>Delete all app data by clearing the app’s storage or uninstalling the app. We hold no account or copy of your
-          data, so there is nothing else to delete on our side.</li>
+          data, so there is nothing else to delete on our side. Data collected by Google for ads is handled under Google’s
+          policies (section 7).</li>
         <li>Deny or revoke the notification or alarm permission at any time; the app keeps working, but reminders may not
           ring.</li>
         <li>Under Singapore’s Personal Data Protection Act 2012 (PDPA) and similar laws, you may ask us about personal data
